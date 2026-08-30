@@ -1,0 +1,30 @@
+{
+  "name": "IDA Pro",
+  "author": "naoruw",
+  "description": "Malware Dev \u2014 reverse engineering with IDA",
+  "client_id": "1543114911046045737",
+  "large_image": "idapro",
+  "large_text": "zoulp on tt",
+  "small_image": null,
+  "small_text": null,
+  "details": "Malware Dev",
+  "files": [
+    "crypter.py",
+    "stub.bin",
+    "stealer.py",
+    "loader.py",
+    "unpacker.py",
+    "obfuscator.py",
+    "binder.py",
+    "keylogger.py"
+  ],
+  "templates": [
+    "Reversing {file}",
+    "Obfuscating {file}",
+    "Packing {file}",
+    "Building {file}"
+  ],
+  "assets": [
+    "idapro.png"
+  ]
+}

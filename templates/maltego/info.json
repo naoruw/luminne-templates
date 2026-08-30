@@ -1,0 +1,30 @@
+{
+  "name": "Maltego",
+  "author": "naoruw",
+  "description": "OSINT Recon \u2014 transforms & entities",
+  "client_id": "1543116214308700240",
+  "large_image": "maltego",
+  "large_text": "zoulp on tt",
+  "small_image": null,
+  "small_text": null,
+  "details": "OSINT Recon",
+  "files": [
+    "ToEmail.tac",
+    "ToDomain.trx",
+    "ToIP.trx",
+    "AffiliationToPerson.tac",
+    "DomainToDNS.trx",
+    "IPToLocation.trx",
+    "EntityGraph.mtg",
+    "Machines.mtz"
+  ],
+  "templates": [
+    "Running {file}",
+    "Transforming {file}",
+    "Pivoting {file}",
+    "Enumerating {file}"
+  ],
+  "assets": [
+    "maltego.png"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "C2 Framework",
+  "author": "naoruw",
+  "description": "C2 \u2014 teamserver, beacons & pivots",
+  "client_id": "1543115835193827408",
+  "large_image": "c2",
+  "large_text": "zoulp on tt",
+  "small_image": null,
+  "small_text": null,
+  "details": "C2 Framework",
+  "files": [
+    "teamserver.py",
+    "beacon.py",
+    "http_listener.py",
+    "dns_listener.py",
+    "stageless.py",
+    "malleable.profile",
+    "agent.py",
+    "payload.ps1",
+    "redirector.py",
+    "pivots.py"
+  ],
+  "templates": [
+    "Handling {file}",
+    "Deploying {file}",
+    "Beaconing {file}",
+    "Tunneling {file}"
+  ],
+  "assets": [
+    "c2.png"
+  ]
+}

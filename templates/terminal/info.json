@@ -1,0 +1,31 @@
+{
+  "name": "Terminal",
+  "author": "naoruw",
+  "description": "Red Team Ops \u2014 terminal + parrot, ParrotOS vibes",
+  "client_id": "1543111974232129576",
+  "large_image": "terminal",
+  "large_text": "zoulp on tt",
+  "small_image": "parrot",
+  "small_text": "I use ParrotOS btw",
+  "details": "Red Team Ops",
+  "files": [
+    "exploit.py",
+    "privesc.sh",
+    "pivot.py",
+    "scanner.py",
+    "listener.py",
+    "bypass.py",
+    "payload.py",
+    "tunnel.py"
+  ],
+  "templates": [
+    "Exploiting {file}",
+    "Pivoting via {file}",
+    "Escalating {file}",
+    "Scanning {file}"
+  ],
+  "assets": [
+    "terminal.png",
+    "parrot.png"
+  ]
+}
