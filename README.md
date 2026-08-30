@@ -1,74 +1,52 @@
-# Luminne Templates
-
 <div align="center">
 
-![Luminne](https://capsule-render.vercel.app/api?type=waving&height=120&section=header&text=Luminne%20Templates&fontSize=38&fontColor=ffffff&color=000000&animation=fadeIn)
-
-**Template gallery for [Luminne](https://github.com/naoruw) — girly • minimal • sharp**
+![header](https://capsule-render.vercel.app/api?type=waving&height=130&section=header&text=Luminne%20Templates&fontSize=38&fontColor=4a2a3a&color=ffd6e8&animation=fadeIn&desc=template%20gallery%20for%20Luminne&descAlignY=75)
 
 </div>
 
 ---
 
-Templates are organized like BetterDiscord themes — each folder contains a preview, info and assets.
+<div align="center">
 
-```
-templates/
-├── terminal/
-│   ├── preview.png      # how the Rich Presence looks
-│   ├── info.json        # name, author, description, details, files, templates, assets
-│   └── assets/
-│       ├── terminal.png
-│       └── parrot.png
-├── ida/
-│   ├── preview.png
-│   ├── info.json
-│   └── assets/idapro.png
-├── c2/
-└── maltego/
-```
+**naoruw** — security researcher & developer making cute but sharp tooling ♡  
+This repo hosts the official templates for **[Luminne](https://github.com/naoruw/luminne)**.
+
+Each template is a ready-to-use Rich Presence preset with preview, info and assets — just download it from Luminne and go.
+
+</div>
+
+---
 
 ### Available templates
 
-| Template | Description | Author |
-|---|---|---|
-| **Terminal** | Red Team Ops — terminal + parrot, ParrotOS vibes | naoruw |
-| **IDA Pro** | Malware Dev — reverse engineering | naoruw |
-| **C2 Framework** | C2 — teamserver, beacons & pivots | naoruw |
-| **Maltego** | OSINT Recon — transforms & entities | naoruw |
+| Template | Description |
+|---|---|
+| **Terminal** | Red Team Ops — terminal + parrot |
+| **IDA Pro** | Malware Dev — reverse engineering |
+| **C2 Framework** | C2 — teamserver & beacons |
+| **Maltego** | OSINT Recon — transforms |
 
-Each `info.json`:
+> More coming soon — stay tuned.
 
-```json
-{
-  "name": "Terminal",
-  "author": "naoruw",
-  "description": "Red Team Ops — terminal + parrot",
-  "details": "Red Team Ops",
-  "large_image": "terminal",
-  "large_text": "zoulp on tt",
-  "small_image": "parrot",
-  "files": ["exploit.py", "pivot.py", "..."],
-  "templates": ["Exploiting {file}", "Pivoting via {file}"],
-  "assets": ["terminal.png", "parrot.png"]
-}
-```
+---
 
-- `large_image` / `small_image` are keys uploaded to the Discord Developer Portal (Art Assets)
-- `details` is the Rich Presence top line — Luminne will prompt if you want to change it on download
-- `assets/` contains the images to upload to the Portal
+### Want to contribute?
 
-### Usage with Luminne
+You’re invited! ♡
 
-1. Open Luminne → Rich Presence → Templates
-2. Choose a card (preview, author, description)
-3. Download — if logged in, Luminne can auto-create the Discord application and upload `assets/` for you (requires user token, shows ban-risk warning)
-4. Otherwise create the app manually at https://discord.com/developers/applications and upload assets from the template folder
+1. Fork this repo
+2. Create a folder `templates/your-template/` with:
+   - `preview.png` — how it looks (600×340 recommended)
+   - `info.json` — name, author, description, details, files, templates, assets
+   - `assets/` — images for `large_image` / `small_image`
+3. Open a Pull Request
+
+Keep it girly, minimal and sharp — just like Luminne.
 
 ---
 
 <div align="center">
 
-<sub>Made with ♡ by naoruw for Luminne</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=ffd6e8&text=made%20with%20♡%20by%20naoruw&fontSize=14&fontColor=4a2a3a" />
 
 </div>
